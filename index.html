@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Valentín</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1 class="titulo">¡Hola,Andrei!</h1>
+    
+    <div id="container"></div>
+    <!-- PANTALLA DE PREGUNTA -->
+    <div id="pregunta" class="popup popup-activo">
+        <h2>¿Quieres ser mi San Valentín? 💘</h2>
+        <div class="botones">
+            <button id="btnSi">Sí 💖</button>
+            <button id="btnNo">No 💔</button>
+        </div>
+    </div>
+
+    <!-- TEXTO FINAL -->
+    <h1 id="teAmo" class="oculto">TE AMO</h1>
+
+    <!-- CONTENEDOR DE CORAZONES -->
+    <div id="corazones"></div>
+
+    <!-- MÚSICA -->
+    <audio id="music" loop>
+        <source src="everything_she_wants.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

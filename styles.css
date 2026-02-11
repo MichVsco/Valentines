@@ -1,0 +1,127 @@
+/* Fuente estilo videojuego */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    background: url("retro.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    overflow: hidden;
+    font-family: "Press Start 2P", cursive;
+    height: 100vh;
+}
+
+.titulo {
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    margin-top: 20px;
+    font-family: "Press Start 2P", sans-serif;
+    z-index: 1;
+    position: relative;
+    text-shadow: 0 0 10px #ff4da6,
+                 0 0 20px #ff4da6,
+                 0 0 30px #ff4da6;
+}
+/* POPUP DE PREGUNTA */
+.popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 350px;
+    background: rgba(231, 113, 158, 0.89); 
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    border: 3px solid #ff4da6;   /* 💗 TU BORDE ROSA FUERTE */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);  /* 💗 Glow rosita */
+    z-index: 1000;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease-in-out;
+}
+
+/* Cuando se activa */
+.popup-activo {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.botones {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 15px;
+}
+
+button {
+    font-family: inherit;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+#btnSi {
+    background: #ff4da6;
+    color: white;
+}
+
+#btnNo {
+    background: #666;
+    color: white;
+}
+
+/* TEXTO TE AMO */
+#teAmo {
+    color: #ff4da6;
+    font-size: 60px;
+    text-shadow: 0 0 12px #ff4da6;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    width: 100%;
+    opacity: 0;
+    transition: 1s;
+    z-index: 5;
+    text-shadow: 0 0 10px white,
+                 0 0 20px white,
+                 0 0 30px whitesmoke;
+}
+
+/* Oculto al inicio */
+.oculto {
+    display: none;
+}
+
+/* CORAZONES */
+.corazon {
+    position: absolute;
+    animation: caer 3s linear infinite;
+    filter: drop-shadow(0 0 5px #ff79c6);
+}
+
+@keyframes caer {
+    0% {
+        transform: translateY(-50px);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+
+body {
+    background: url("retro.jpeg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Press Start 2P', cursive;
+    height: 100vh;
+}
+
